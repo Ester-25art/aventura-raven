@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>A Crônica de Raven</title>
+  <style>
+    body {
+      margin: 0;
+      height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      flex-direction: column;
+      background: url('https://i.ibb.co/dtWdrh6/pergaminho-textura.jpg') no-repeat center center/cover;
+      font-family: 'Georgia', serif;
+      color: #3b2f1e;
+      text-align: center;
+    }
+
+    .moldura {
+      padding: 50px;
+      border: 15px solid transparent;
+      border-image: url('https://i.ibb.co/G9XkgPL/moldura-runas.png') 30 round; 
+      background: rgba(255, 248, 220, 0.85);
+      border-radius: 15px;
+      max-width: 800px;
+    }
+
+    h1 {
+      font-size: 3rem;
+      margin-bottom: 30px;
+      color: #4a2c0a;
+      text-shadow: 1px 1px 2px #d4c6a1;
+    }
+
+    button {
+      padding: 15px 40px;
+      font-size: 1.2rem;
+      font-weight: bold;
+      border: 2px solid #4a2c0a;
+      border-radius: 10px;
+      background: #c9a66b;
+      color: #2b1b0d;
+      cursor: pointer;
+      transition: transform 0.2s, background 0.3s;
+      font-family: 'Georgia', serif;
+    }
+
+    button:hover {
+      background: #b0895f;
+      transform: scale(1.1);
+    }
+  </style>
+</head>
+<body>
+  <div class="moldura">
+    <h1>⚔️ A Crônica de Raven ⚔️</h1>
+    <button onclick="iniciarJogo()">Iniciar Aventura</button>
+  </div>
+
+  <script>
+    function iniciarJogo() {
+      document.body.innerHTML = `
+        <div class="moldura">
+          <h1>Capítulo 1: O Chamado da Floresta</h1>
+          <p>Em um reino distante, onde as sombras escondem segredos e a magia permeia o ar, 
+          Raven desperta para sua primeira jornada...</p>
+        </div>`;
+    }
+  </script>
+</body>
+</html>
